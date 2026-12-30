@@ -1,0 +1,8 @@
+INSTALLATION (XAMPP)
+1. Démarrez Apache et MySQL.
+2. Copiez le dossier "bgtech" dans le dossier htdocs de XAMPP.
+3. Ouvrez config.php avec le Bloc-notes et écrivez un mot secret dans CLE_INSTALLATION.
+4. Ouvrez http://localhost/bgtech/installer.php et créez votre compte.
+5. Administration : http://localhost/bgtech/admin.php
+6. Site : http://localhost/bgtech/
+Après l'installation, supprimez installer.php.
